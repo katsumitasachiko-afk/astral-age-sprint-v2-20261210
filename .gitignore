@@ -1,0 +1,6 @@
+still-*.png
+_render/
+_verify/
+__pycache__/
+*.pyc
+.makefun/freshness.json
